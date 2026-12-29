@@ -1,2 +1,2 @@
-# scp-xs-privacy
-SCP XS privacy policy
+# scp-xs-alone-privacy
+SCP XS alone privacy policy
